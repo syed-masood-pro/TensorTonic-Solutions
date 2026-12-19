@@ -11,6 +11,6 @@ def word_count_dict(sentences: list) -> dict:
             else:
                 counts[x]=1
             '''better:
-            counts[token] = counts.get(token, 0) + 1
+            counts[x] = counts.get(x, 0) + 1
             '''
     return counts
