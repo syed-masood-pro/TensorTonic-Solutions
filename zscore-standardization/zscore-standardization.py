@@ -27,9 +27,11 @@ def zscore_standardize(X: list, axis: int = 0, eps: float = 1e-12) -> np.ndarray
         for row in X:
             row_sd=np.std(row)
             row_mean=np.mean(row)
+            denom = row_sd if row_sd >= eps else eps
+            
             temp=[]
             for val in row:
-                temp.append(round((val-row_mean)/(row_sd+eps),6))
+                temp.append(round((val-row_mean)/(denom),6))
 
             result.append(temp)
         return result
