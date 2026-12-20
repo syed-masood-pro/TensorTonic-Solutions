@@ -35,3 +35,18 @@ def zscore_standardize(X: list, axis: int = 0, eps: float = 1e-12) -> np.ndarray
 
             result.append(temp)
         return result
+
+
+    '''
+    Optimized solution:
+    arr = np.asarray(X, dtype=float)
+    
+    # keepdims=True preserves 2D shape so broadcasting works automatically for both axis=0 and axis=1
+    mean = np.mean(arr, axis=axis, keepdims=True)
+    sd = np.std(arr, axis=axis, keepdims=True)
+    
+    # Replace near-zero standard deviations with eps without touching normal values
+    denom = np.where(sd >= eps, sd, eps)
+    
+    return (arr - mean) / denom
+    '''
