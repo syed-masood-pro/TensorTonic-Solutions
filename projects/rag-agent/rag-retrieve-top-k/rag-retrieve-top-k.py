@@ -6,12 +6,12 @@ def retrieve_top_k(query_embedding, chunks, k):
     import numpy as np
     '''
     For A = [3, 2, 0, 5] and B = [1, 0, 0, 0]:
-    1. Dot product: 3(1) + 2(0) + 0(0) + 5(0) = 3.
+    1. dot product: 3(1) + 2(0) + 0(0) + 5(0) = 3.
 
-    2. Magnitudes: |A|= sqrt(9 + 4 + 0 + 25) = sqrt(38)= ~6.16, 
+    2. magnitudes: |A|= sqrt(9 + 4 + 0 + 25) = sqrt(38)= ~6.16, 
 |B| = sqrt(1+0+0+0) = 1.
 
-    3. Similarity: 3/(6.16 * 1) = ~0.487
+    3. similarity: 3/(6.16 * 1) = ~0.487
     '''
 
     def Magnitude(x):
