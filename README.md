@@ -29,6 +29,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Word Count Dictionary | Count token occurrences in text and return a dictionary mapping each distinct word to its frequency. | https://www.tensortonic.com/problems/word-count-dict |
 | Implement z-Score Standardization | Standardize NumPy features to zero mean and unit variance with explicit handling for constant columns. | https://www.tensortonic.com/problems/zscore-standardization |
 | Retrieve the Most Relevant Chunks |  | https://www.tensortonic.com/projects/rag-agent/rag-retrieve-top-k |
+| Retrieve the Top K Unseen Items |  | https://www.tensortonic.com/projects/two-tower-recommender/twotower-top-k-unseen |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/syedmasood_pro)
 <!-- tensortonic:end -->
