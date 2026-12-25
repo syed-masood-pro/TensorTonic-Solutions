@@ -26,7 +26,11 @@ def matrix_normalization(matrix: list, axis=None, norm_type: str = "l2") -> np.n
 
     # Handle axis=None: compute ONE global denominator across the entire matrix
     if axis is None:
-        all_vals = [i for row in matrix for i in row]
+        all_vals = []
+        for row in matrix:
+            for i in row:      
+                all_vals.append(i)
+                
         if norm_type == "l1":
             denom = sum(abs(i) for i in all_vals)
         elif norm_type == "l2":
