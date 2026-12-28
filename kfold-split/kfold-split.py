@@ -79,11 +79,7 @@ def kfold_split(N: int, k: int, shuffle: bool = True, seed: int = 0) -> list:
     result=[]
     for i in range(len(splt)):
         dictt=dict()
-        temp=[]
-        for j in  range(len(splt)):
-            if i!=j:
-                temp.extend(splt[j].tolist())
-        dictt['train_idx']=temp
+        dictt['train_idx']=np.concatenate(splt[:i] + splt[i + 1:])
         dictt['val_idx']=splt[i]
         result.append(dictt)
 
