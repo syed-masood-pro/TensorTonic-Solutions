@@ -34,6 +34,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Time-Based Split with a Gap](https://www.tensortonic.com/problems/time-based-split-with-gap?utm_source=github&utm_medium=community&utm_campaign=solutions) | Split rows into training and validation sets along time, with a gap after the cutoff so labels cannot leak across it. |
 | [Word Count Dictionary](https://www.tensortonic.com/problems/word-count-dict?utm_source=github&utm_medium=community&utm_campaign=solutions) | Count token occurrences in text and return a dictionary mapping each distinct word to its frequency. |
 | [Implement z-Score Standardization](https://www.tensortonic.com/problems/zscore-standardization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Standardize NumPy features to zero mean and unit variance with explicit handling for constant columns. |
+| [Walk-Forward Validation Splits](https://www.tensortonic.com/projects/demand-forecasting/fcst-walk-forward?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Retrieve the Most Relevant Chunks](https://www.tensortonic.com/projects/rag-agent/rag-retrieve-top-k?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Retrieve the Top K Unseen Items](https://www.tensortonic.com/projects/two-tower-recommender/twotower-top-k-unseen?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 
