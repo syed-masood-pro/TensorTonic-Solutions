@@ -92,3 +92,53 @@ def confusion_matrix_norm(y_true: list, y_pred: list, num_classes: int | None = 
         #transponse it back
         res = [list(row) for row in zip(*temp)]
         return np.array(res)
+
+
+"""
+Optimized solution from AI
+import numpy as np
+
+
+def confusion_matrix_norm(
+    y_true: list,
+    y_pred: list,
+    num_classes: int | None = None,
+    normalize: str = "none",
+) -> np.ndarray:
+
+    y_true = np.asarray(y_true, dtype=int)
+    y_pred = np.asarray(y_pred, dtype=int)
+
+    # 1. Determine K (handles empty inputs cleanly)
+    if num_classes is not None:
+        k = num_classes
+    elif y_true.size == 0 and y_pred.size == 0:
+        return np.zeros((0, 0), dtype=int if normalize == "none" else float)
+    else:
+        k = max(y_true.max(initial=0), y_pred.max(initial=0)) + 1
+
+    # 2. Vectorized counting in C (replaces the Python zip loop)
+    flat_idx = y_true * k + y_pred
+    matrix = np.bincount(flat_idx, minlength=k * k).reshape(k, k)
+
+    if normalize == "none":
+        return matrix
+
+    # 3. Choose divisor based on normalization mode
+    if normalize == "true":
+        totals = matrix.sum(axis=1, keepdims=True)
+    elif normalize == "pred":
+        totals = matrix.sum(axis=0, keepdims=True)
+    elif normalize == "all":
+        totals = matrix.sum()
+    else:
+        raise ValueError(
+            f"Unknown normalize mode: {normalize!r}. Use 'none', 'true', 'pred', or 'all'."
+        )
+
+    # 4. Safe vectorized division (avoids ZeroDivisionError / NaNs)
+    out = np.zeros_like(matrix, dtype=float)
+    return np.divide(matrix, totals, out=out, where=totals != 0)
+
+
+"""
