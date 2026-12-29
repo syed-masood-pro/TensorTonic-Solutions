@@ -21,6 +21,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 
 | Problem | Description |
 |---|---|
+| [Compute Confusion Matrix with Normalization](https://www.tensortonic.com/problems/confusion-matrix-norm?utm_source=github&utm_medium=community&utm_campaign=solutions) | Build a multiclass confusion matrix and optionally normalize counts by true-class rows or predicted-class columns. |
 | [Implement Cross-Entropy Loss](https://www.tensortonic.com/problems/cross-entropy-loss?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute multiclass cross-entropy loss from class probabilities and integer labels with stable logarithms. |
 | [Edit Distance](https://www.tensortonic.com/problems/edit-distance?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute Levenshtein edit distance between two strings using dynamic programming over insertions, deletions, and substitutions. |
 | [ETL Deduplication](https://www.tensortonic.com/problems/etl-deduplication?utm_source=github&utm_medium=community&utm_campaign=solutions) | Deduplicate ETL records by configured key fields while applying the required policy for repeated entries. |
