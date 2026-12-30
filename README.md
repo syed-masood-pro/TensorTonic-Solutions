@@ -39,6 +39,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Per-Class Sensitivity and Precision](https://www.tensortonic.com/projects/ecg-heartbeat/ecg-class-metrics?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Retrieve the Most Relevant Chunks](https://www.tensortonic.com/projects/rag-agent/rag-retrieve-top-k?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Retrieve the Top K Unseen Items](https://www.tensortonic.com/projects/two-tower-recommender/twotower-top-k-unseen?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
+| [Precision, Recall and F1 per Frame](https://www.tensortonic.com/projects/voice-activity-detection/vad-frame-f1?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/syedmasood_pro?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
