@@ -23,9 +23,9 @@ def f1_micro(y_true: list[int], y_pred: list[int]) -> float:
         fp.append(fp_c)
         fn.append(fn_c)
     
-    total_tp = sum(tp)
-    total_fp = sum(fp)
-    total_fn = sum(fn)
+    total_tp = np.sum(tp)
+    total_fp = np.sum(fp)
+    total_fn = np.sum(fn)
     
     p=total_tp/(total_tp+total_fp) if (total_tp+total_fp)>0 else 0
     r=total_tp/(total_tp+total_fn) if (total_tp+total_fn)>0 else 0
