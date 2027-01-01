@@ -32,3 +32,22 @@ def f1_micro(y_true: list[int], y_pred: list[int]) -> float:
     f1=(2*p*r)/(p+r) if (p+r)>0 else 0
     
     return f1
+
+    """
+    Optimized solution:
+    
+total_tp = 0
+total_fp = 0
+total_fn = 0
+
+for t, p in zip(y_true, y_pred):
+    if t == p:
+        total_tp += 1
+    else:
+        total_fp += 1
+        total_fn += 1
+
+print(total_tp,total_fp,total_fn)
+denom = 2 * total_tp + total_fp + total_fn
+print(float((2 * total_tp) / denom) if denom > 0 else 0.0)
+    """
