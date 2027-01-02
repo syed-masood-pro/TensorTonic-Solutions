@@ -21,6 +21,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 
 | Problem | Description |
 |---|---|
+| [Compute AUC (Area Under ROC)](https://www.tensortonic.com/problems/auc?utm_source=github&utm_medium=community&utm_campaign=solutions) | Calculate binary-classification ROC AUC from false-positive and true-positive rates using trapezoidal integration. |
 | [Compute Accuracy, Precision, Recall, F1](https://www.tensortonic.com/problems/classification-metrics?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute binary accuracy, precision, recall, and F1 score from predicted and true class labels. |
 | [Compute Confusion Matrix with Normalization](https://www.tensortonic.com/problems/confusion-matrix-norm?utm_source=github&utm_medium=community&utm_campaign=solutions) | Build a multiclass confusion matrix and optionally normalize counts by true-class rows or predicted-class columns. |
 | [Implement Cross-Entropy Loss](https://www.tensortonic.com/problems/cross-entropy-loss?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute multiclass cross-entropy loss from class probabilities and integer labels with stable logarithms. |
