@@ -9,12 +9,13 @@ def auc(fpr: list, tpr: list) -> float:
     fpr=[0.0, 0.0, 0.5, 1.0]
     tpr =[0.0, 0.5, 1.0, 1.0]
     """
-    tpr=np.array(tpr)
-    dx=np.diff(fpr)     #width of each trapezoid: [0.0, 0.5, 0.5]
-    avg_height=(tpr[:-1]+tpr[1:])/2 #average height: [0.25, 0.75, 1.0]
-    auc=np.sum(dx*avg_height) # 0.0*0.25 + 0.5*0.75 + 0.5*1.0 = 0.875
+    area=0
+    for i in range(1, len(fpr)):
+        width=fpr[i]-fpr[i-1]
+        height=(tpr[i]+tpr[i-1])/2
+        area+=width*height
 
-    return auc
+    return area
 
     '''
     or else
